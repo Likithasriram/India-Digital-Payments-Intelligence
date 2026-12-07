@@ -1,0 +1,39 @@
+Object,Column,Meaning,Grain_or_type,Unit_or_key,Lineage_or_rule
+vw_dpa_dim_month_v1,month_key,First day of calendar month,Unique month,DATE,Indian fiscal year starts in April
+vw_dpa_dim_month_v1,fiscal_year,Fiscal year label,Month dimension,YYYY-YY,Derived from month_key
+vw_dpa_dim_fiscal_year_v1,fiscal_year_key,Conformed fiscal year key,Unique financial year,YYYY-YY,April through March fiscal-year convention
+vw_dpa_dim_payment_channel_v1,channel_key,Conformed channel key,Unique channel,UPI IMPS NETC or RBI-prefixed category,Only exact UPI IMPS NETC categories share keys across systems
+vw_dpa_dim_metric_v1,metric_key,Metric definition key,Unique metric,Text,Defines semantic class standard unit and aggregation rule
+vw_dpa_dim_rbi_category_v1,category_key,Stable hash of RBI source category,Unique RBI category,CHAR(64),Source category code name part and section retained
+vw_dpa_dim_source_v1,source_key,Stable hash for report source,Unique system/file/sheet/release or dataset,CHAR(64),NPCI dataset SHA-256 and RBI release period retained
+vw_dpa_rbi_monthly_fact_v1,observation_key,Original RBI observation key,One trusted numeric observation,CHAR(64),Source lineage and release fields preserved
+vw_dpa_rbi_monthly_fact_v1,month_key,Observation month start,Monthly observation,DATE,Only month and as_on observations enter this fact
+vw_dpa_rbi_monthly_fact_v1,reporting_period,Release period,Source release,YYYY-MM,Preserves reporting vintage
+vw_dpa_rbi_monthly_fact_v1,category_key,Conformed RBI category,Category foreign key,CHAR(64),Relates to vw_dpa_dim_rbi_category_v1
+vw_dpa_rbi_monthly_fact_v1,channel_key,Payment channel when recognized,Channel foreign key,Text,UPI IMPS NETC mapped; other categories remain RBI-prefixed
+vw_dpa_rbi_monthly_fact_v1,metric_key,Standard semantic metric,Metric foreign key,Text,Flows stocks and fraud measures remain distinct
+vw_dpa_rbi_monthly_fact_v1,source_numeric_value,Value in source-reported unit,DECIMAL(30,18),source_unit,Retains original numeric quantity
+vw_dpa_rbi_monthly_fact_v1,standardized_value,Converted value for comparison within class,DECIMAL arithmetic,million crore or count,Volume lakh to million; infrastructure lakh to count
+vw_dpa_rbi_monthly_fact_v1,source_key,Source lineage foreign key,CHAR(64),Hash,Links to source file/sheet/release dimension
+vw_dpa_rbi_monthly_fact_v1,value_raw,Original ETL source display string,Text,Original source form,Retained alongside numeric source value
+vw_dpa_rbi_fy_fact_v1,observation_fiscal_year,Observed FY period,Financial-year observation,YYYY-YY,Separate fact; not a month date
+vw_dpa_rbi_fy_fact_v1,standardized_value,Value normalized to metric standard unit,DECIMAL arithmetic,Metric standard unit,Source value and release lineage retained
+vw_dpa_npci_metric_fact_v1,observation_key,Idempotent source-cell identity,One metric cell,CHAR(64),SHA-256 of product period metric source file sheet and row
+vw_dpa_npci_metric_fact_v1,month_key,Observation month,Monthly metric cell,DATE,Links to month dimension
+vw_dpa_npci_metric_fact_v1,channel_key,UPI IMPS or NETC,Channel foreign key,Text,Links to shared channel dimension
+vw_dpa_npci_metric_fact_v1,metric_key,Semantic measure code,Metric foreign key,Text,Links to metric dimension
+vw_dpa_npci_metric_fact_v1,source_value_raw,Original source cell display,Text,Original unit,Preserved without replacing normalized value
+vw_dpa_npci_metric_fact_v1,standardized_value,Parsed normalized metric,DECIMAL(30,12),normalized_unit,NULL remains NULL
+vw_dpa_npci_metric_fact_v1,source_key,Source dataset lineage key,CHAR(64),Hash,Includes source dataset SHA-256
+vw_dpa_npci_monthly_fact_v1,month_key,Observation month,One product month,DATE,Unique on channel_key plus month_key
+vw_dpa_npci_monthly_fact_v1,transaction_volume_mn,Transaction volume,Monthly transaction flow,million transactions,Use for trend growth and average transaction value
+vw_dpa_npci_monthly_fact_v1,transaction_value_cr,Transaction value,Monthly transaction flow,crore INR,Use for trend growth and average transaction value
+vw_dpa_npci_monthly_fact_v1,average_transaction_value_rs,Average transaction value,Ratio,INR per transaction,crore times 10 divided by million
+vw_dpa_npci_monthly_fact_v1,volume_share_pct,Share of reported channel volume,Monthly channel share,percent,UPI plus IMPS plus NETC only when all three channels are present
+vw_dpa_npci_monthly_fact_v1,value_share_pct,Share of reported channel value,Monthly channel share,percent,UPI plus IMPS plus NETC only when all three channels are present
+vw_dpa_npci_monthly_fact_v1,market_share_scope,Denominator scope label,Static scope,Text,Not total digital payments market share
+vw_dpa_npci_monthly_fact_v1,tag_issuance_nos_btd,NETC tag issuance,Financial-year cumulative measure,nos,Not additive over months
+vw_dpa_npci_monthly_fact_v1,annual_pass_volume_mn_reported,Annual pass volume as reported,Unspecified basis,million,Current blanks remain NULL
+vw_dpa_forecast_monthly_v1,series_key,Source/channel/metric series identity,One monthly target per series,Text,Separates overlapping RBI and NPCI channels; v1 feed is NPCI only
+vw_dpa_forecast_monthly_v1,temporal_partition,Train or holdout partition,Series-specific monthly split,TRAIN or HOLDOUT,Last 12 observed months are holdout
+vw_dpa_forecast_monthly_v1,leakage_guard,Feature-generation restriction,Text,Static label,Contains observed actuals only; no future-derived features

@@ -1,0 +1,16 @@
+services:
+  mysql-rbi-test:
+    image: mysql:8.0.44
+    container_name: ${RBI_TEST_CONTAINER}
+    environment:
+      MYSQL_ROOT_PASSWORD: ${RBI_TEST_PASSWORD}
+      MYSQL_DATABASE: india_digital_payments_db
+    command: ["mysqld", "--sql-mode=ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"]
+    ports:
+      - "127.0.0.1:${RBI_TEST_PORT:-3307}:3306"
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p\"$$MYSQL_ROOT_PASSWORD\" --silent"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+    restart: "no"

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="936pt" height="540pt" viewBox="0 0 936 540" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T18:43:18.396392</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 540 
+L 936 540 
+L 936 0 
+L 0 0 
+z
+" style="fill: #f5f3ee"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 59.7168 243.648 
+L 443.8512 243.648 
+Q 454.1472 243.648 454.1472 237.708 
+L 454.1472 140.292 
+Q 454.1472 134.352 443.8512 134.352 
+L 59.7168 134.352 
+Q 49.4208 134.352 49.4208 140.292 
+L 49.4208 237.708 
+Q 49.4208 243.648 59.7168 243.648 
+z
+" clip-path="url(#pe362745987)" style="fill: #ffffff; stroke: #d9e1e3; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 479.9808 243.648 
+L 660.0672 243.648 
+Q 670.3632 243.648 670.3632 237.708 
+L 670.3632 140.292 
+Q 670.3632 134.352 660.0672 134.352 
+L 479.9808 134.352 
+Q 469.6848 134.352 469.6848 140.292 
+L 469.6848 237.708 
+Q 469.6848 243.648 479.9808 243.648 
+z
+" clip-path="url(#pe362745987)" style="fill: #ffffff; stroke: #d9e1e3; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 696.1968 243.648 
+L 876.2832 243.648 
+Q 886.5792 243.648 886.5792 237.708 
+L 886.5792 140.292 
+Q 886.5792 134.352 876.2832 134.352 
+L 696.1968 134.352 
+Q 685.9008 134.352 685.9008 140.292 
+L 685.9008 237.708 
+Q 685.9008 243.648 696.1968 243.648 
+z
+" clip-path="url(#pe362745987)" style="fill: #ffffff; stroke: #d9e1e3; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 454.896 194.4 
+Q 461.448 194.4 466.267047 194.4 
+" clip-path="url(#pe362745987)" style="fill: none; stroke: #007f79; stroke-width: 1.55; stroke-linecap: round"/>
+    <path d="M 461.067047 191.8 
+L 466.267047 194.4 
+L 461.067047 197 
+z
+" clip-path="url(#pe362745987)" style="fill: #007f79; stroke: #007f79; stroke-width: 1.55; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 672.048 194.4 
+Q 678.132 194.4 682.483047 194.4 
+" clip-path="url(#pe362745987)" style="fill: none; stroke: #007f79; stroke-width: 1.55; stroke-linecap: round"/>
+    <path d="M 677.283047 191.8 
+L 682.483047 194.4 
+L 677.283047 197 
+z
+" clip-path="url(#pe362745987)" style="fill: #007f79; stroke: #007f79; stroke-width: 1.55; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 59.7168 421.848 
+L 301.5792 421.848 
+Q 311.8752 421.848 311.8752 415.908 
+L 311.8752 296.892 
+Q 311.8752 290.952 301.5792 290.952 
+L 59.7168 290.952 
+Q 49.4208 290.952 49.4208 296.892 
+L 49.4208 415.908 
+Q 49.4208 421.848 59.7168 421.848 
+z
+" clip-path="url(#pe362745987)" style="fill: #ffffff; stroke: #d9e1e3; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 348.0048 421.848 
+L 589.8672 421.848 
+Q 600.1632 421.848 600.1632 415.908 
+L 600.1632 296.892 
+Q 600.1632 290.952 589.8672 290.952 
+L 348.0048 290.952 
+Q 337.7088 290.952 337.7088 296.892 
+L 337.7088 415.908 
+Q 337.7088 421.848 348.0048 421.848 
+z
+" clip-path="url(#pe362745987)" style="fill: #ffffff; stroke: #d9e1e3; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 636.2928 421.848 
+L 876.2832 421.848 
+Q 886.5792 421.848 886.5792 415.908 
+L 886.5792 296.892 
+Q 886.5792 290.952 876.2832 290.952 
+L 636.2928 290.952 
+Q 625.9968 290.952 625.9968 296.892 
+L 625.9968 415.908 
+Q 625.9968 421.848 636.2928 421.848 
+z
+" clip-path="url(#pe362745987)" style="fill: #ffffff; stroke: #d9e1e3; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 313.56 356.4 
+Q 324.792 356.4 334.291047 356.4 
+" clip-path="url(#pe362745987)" style="fill: none; stroke: #007f79; stroke-width: 1.55; stroke-linecap: round"/>
+    <path d="M 329.091047 353.8 
+L 334.291047 356.4 
+L 329.091047 359 
+z
+" clip-path="url(#pe362745987)" style="fill: #007f79; stroke: #007f79; stroke-width: 1.55; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 601.848 356.4 
+Q 613.08 356.4 622.579047 356.4 
+" clip-path="url(#pe362745987)" style="fill: none; stroke: #007f79; stroke-width: 1.55; stroke-linecap: round"/>
+    <path d="M 617.379047 353.8 
+L 622.579047 356.4 
+L 617.379047 359 
+z
+" clip-path="url(#pe362745987)" style="fill: #007f79; stroke: #007f79; stroke-width: 1.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 51.948 137.16 
+L 451.62 137.16 
+" clip-path="url(#pe362745987)" style="fill: none; stroke: #007f79; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 472.212 137.16 
+L 667.836 137.16 
+" clip-path="url(#pe362745987)" style="fill: none; stroke: #d4a64a; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 688.428 137.16 
+L 884.052 137.16 
+" clip-path="url(#pe362745987)" style="fill: none; stroke: #007f79; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 51.948 293.76 
+L 309.348 293.76 
+" clip-path="url(#pe362745987)" style="fill: none; stroke: #007f79; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 340.236 293.76 
+L 597.636 293.76 
+" clip-path="url(#pe362745987)" style="fill: none; stroke: #007f79; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 628.524 293.76 
+L 884.052 293.76 
+" clip-path="url(#pe362745987)" style="fill: none; stroke: #007f79; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="64.584" y="161.077969" transform="rotate(-0 64.584 161.077969)">Training history</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="64.584" y="186.009844" transform="rotate(-0 64.584 186.009844)">Apr 2021 to Mar 2025 | 48 months</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="484.848" y="161.077969" transform="rotate(-0 484.848 161.077969)">Fixed holdout</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="484.848" y="185.917148" transform="rotate(-0 484.848 185.917148)">Apr 2025 to Mar 2026</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="701.064" y="161.077969" transform="rotate(-0 701.064 161.077969)">Future horizon</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="701.064" y="185.917148" transform="rotate(-0 701.064 185.917148)">Apr 2026 to Mar 2027</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="64.584" y="317.677969" transform="rotate(-0 64.584 317.677969)">Rolling backtests</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(64.584 342.609844)">13 monthly origins | 12 steps each</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(64.584 357.834844)">History expands from 24 months</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(64.584 373.059844)">Inner tuning for ARIMA and SARIMA</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="352.872" y="317.677969" transform="rotate(-0 352.872 317.677969)">Freeze the model</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(352.872 342.609844)">Select by complete training WAPE</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(352.872 357.834844)">Score holdout from Mar 2025 origin</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(352.872 373.059844)">Holdout actuals used for scoring</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="641.16" y="317.677969" transform="rotate(-0 641.16 317.677969)">Refit and forecast</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(641.16 342.609844)">Refit on 60 completed months</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(641.16 357.834844)">Forecast from Mar 2026 origin</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(641.16 373.059844)">Publish 12 monthly points per series</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="50.544" y="475.2" transform="rotate(-0 50.544 475.2)">Training backtests select the model. The fixed holdout measures performance on later observations.</text>
+   </g>
+  </g>
+  <g id="line2d_7">
+   <path d="M 50.544 91.8 
+L 885.456 91.8 
+" style="fill: none; stroke: #d4a64a; stroke-width: 2; stroke-linecap: square"/>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 27px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="48.672" y="40.5" transform="rotate(-0 48.672 40.5)">Forecasting methodology and timeline</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f79" x="50.544" y="72.9" transform="rotate(-0 50.544 72.9)">Chronological validation for six monthly NPCI volume and value series</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102a43" x="50.544" y="517.32" transform="rotate(-0 50.544 517.32)">Sources   Baseline and statistical forecasting reports | Frozen registry | Future forecasting report</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe362745987">
+   <rect x="0" y="0" width="936" height="540"/>
+  </clipPath>
+ </defs>
+</svg>

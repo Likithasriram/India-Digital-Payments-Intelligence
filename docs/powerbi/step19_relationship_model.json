@@ -1,0 +1,47 @@
+{
+  "model": "India Digital Payments Analytics v1",
+  "storage_mode_recommendation": "Import for 60-month trend facts; DirectQuery is optional for the large RBI lineage fact.",
+  "fact_tables": [
+    {"name": "vw_dpa_rbi_monthly_fact_v1", "grain": "one trusted RBI monthly or as-on numeric observation"},
+    {"name": "vw_dpa_rbi_fy_fact_v1", "grain": "one trusted RBI financial-year observation; no month relationship"},
+    {"name": "vw_dpa_npci_metric_fact_v1", "grain": "one NPCI source metric cell, including NULL cells"},
+    {"name": "vw_dpa_npci_monthly_fact_v1", "grain": "one NPCI channel-month analytics row"},
+    {"name": "vw_dpa_forecast_monthly_v1", "grain": "one NPCI channel-month-metric actual target"}
+  ],
+  "dimensions": [
+    {"name": "vw_dpa_dim_month_v1", "key": "month_key", "unique": true},
+    {"name": "vw_dpa_dim_fiscal_year_v1", "key": "fiscal_year_key", "unique": true},
+    {"name": "vw_dpa_dim_payment_channel_v1", "key": "channel_key", "unique": true},
+    {"name": "vw_dpa_dim_metric_v1", "key": "metric_key", "unique": true},
+    {"name": "vw_dpa_dim_rbi_category_v1", "key": "category_key", "unique": true},
+    {"name": "vw_dpa_dim_source_v1", "key": "source_key", "unique": true}
+  ],
+  "relationships": [
+    {"one": "vw_dpa_dim_month_v1.month_key", "many": "vw_dpa_rbi_monthly_fact_v1.month_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_month_v1.month_key", "many": "vw_dpa_npci_metric_fact_v1.month_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_month_v1.month_key", "many": "vw_dpa_npci_monthly_fact_v1.month_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_month_v1.month_key", "many": "vw_dpa_forecast_monthly_v1.month_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_fiscal_year_v1.fiscal_year_key", "many": "vw_dpa_dim_month_v1.fiscal_year", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_fiscal_year_v1.fiscal_year_key", "many": "vw_dpa_rbi_fy_fact_v1.observation_fiscal_year", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_payment_channel_v1.channel_key", "many": "vw_dpa_rbi_monthly_fact_v1.channel_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_payment_channel_v1.channel_key", "many": "vw_dpa_npci_metric_fact_v1.channel_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_payment_channel_v1.channel_key", "many": "vw_dpa_npci_monthly_fact_v1.channel_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_payment_channel_v1.channel_key", "many": "vw_dpa_forecast_monthly_v1.channel_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_metric_v1.metric_key", "many": "vw_dpa_rbi_monthly_fact_v1.metric_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_metric_v1.metric_key", "many": "vw_dpa_rbi_fy_fact_v1.metric_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_metric_v1.metric_key", "many": "vw_dpa_npci_metric_fact_v1.metric_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_metric_v1.metric_key", "many": "vw_dpa_forecast_monthly_v1.metric_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_rbi_category_v1.category_key", "many": "vw_dpa_rbi_monthly_fact_v1.category_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_rbi_category_v1.category_key", "many": "vw_dpa_rbi_fy_fact_v1.category_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_source_v1.source_key", "many": "vw_dpa_rbi_monthly_fact_v1.source_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_source_v1.source_key", "many": "vw_dpa_rbi_fy_fact_v1.source_key", "cardinality": "1:*", "filter": "single direction"},
+    {"one": "vw_dpa_dim_source_v1.source_key", "many": "vw_dpa_npci_metric_fact_v1.source_key", "cardinality": "1:*", "filter": "single direction"}
+  ],
+  "model_rules": [
+    "Keep RBI and NPCI transaction facts as separate tables; do not create a relationship between facts.",
+    "RBI financial-year observations use a separate fact and must not join the month dimension.",
+    "Infrastructure stocks, BTD cumulative values, fraud ratios, and fraud counts are not transaction-flow totals.",
+    "NPCI channel shares cover UPI, IMPS, and NETC only; do not label them whole-market share.",
+    "The NPCI monthly wide fact has multiple metric columns; use the NPCI metric fact when a metric-dimension relationship is needed."
+  ]
+}

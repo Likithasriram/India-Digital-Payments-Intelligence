@@ -1,0 +1,10 @@
+run_id=20261121T133504
+script_version=05.6-layouts
+status=COMPLETE
+files_loaded=56
+files_partial=0
+files_failed=0
+sections_loaded=246
+sections_failed=0
+long_rows=33420
+long_csv_sha256=b0a2263ed1d08968e4e555fc44ed90e23866482a3697af636c8eb3dd60ad8387

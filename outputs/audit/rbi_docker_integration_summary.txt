@@ -1,0 +1,27 @@
+RBI reporting integration test — PASS
+Run report: rbi_docker_integration_20261124T121912.json
+Environment: MySQL Community Server 8.0.44, localhost:3307, ONLY_FULL_GROUP_BY enabled
+
+Counts
+- Raw records: 33,420
+- Numeric view records: 33,417
+- Trusted current observations: 10,720
+- Release observations: 33,007
+- Earlier release records (release observations minus trusted current): 22,287
+- Populated canonical conflict groups: 51
+- Quarantined candidate rows: 410
+- Numeric conversion mismatches: 0
+
+Safety checks
+- Missing canonical conflict candidates from quarantine: 0
+- Trusted conflict rows and trusted/unresolved overlap: 0
+- Duplicate release keys and trusted business-key duplicates: 0
+- Missing source lineage for raw, trusted, or unresolved records: 0
+- Unaccounted raw rows: 0
+- ONLY_FULL_GROUP_BY: enabled throughout the migration test
+- Rollback removed all eight reporting views; redeployment and its checks passed
+
+Cleanup
+- The test container and its Compose network were removed.
+- No Docker volumes were created or removed. The pulled mysql:8.0.44 image remains available locally.
+- Production MySQL port 3306 was not accessed. Raw data, source CSVs, and existing views were not modified.
